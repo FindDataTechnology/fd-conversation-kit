@@ -33,7 +33,7 @@ the wire did not carry.
 Not published to npm yet. Install straight from GitHub:
 
 ```bash
-npm install github:FindDataTechnology/fd-conversation-kit
+npm install @finddatatechnology/fd-conversation-kit
 ```
 
 ## Usage
@@ -44,7 +44,7 @@ import {
   reduceA2aFrame,
   EMPTY_A2A_TURN,
   a2aTurnBlocks,
-} from "fd-conversation-kit";
+} from "@finddatatechnology/fd-conversation-kit";
 
 const controller = createMemoryController({
   onSend(text) {

@@ -1,5 +1,5 @@
 {
-  "name": "fd-conversation-kit",
+  "name": "@finddatatechnology/fd-conversation-kit",
   "version": "0.1.0",
   "description": "Transport-agnostic conversation model for AI chat surfaces: one turn/block shape, WebSocket and A2A adapters, host context, controller seam.",
   "type": "module",
