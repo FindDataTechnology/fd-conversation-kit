@@ -1,0 +1,40 @@
+{
+  "name": "fd-conversation-kit",
+  "version": "0.1.0",
+  "description": "Transport-agnostic conversation model for AI chat surfaces: one turn/block shape, WebSocket and A2A adapters, host context, controller seam.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/core.test.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "ci": "npm run typecheck && npm test && npm run build && npm pack --dry-run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "conversation",
+    "chat",
+    "adapter",
+    "a2a",
+    "websocket",
+    "typescript"
+  ]
+}
