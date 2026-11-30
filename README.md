@@ -30,8 +30,10 @@ the wire did not carry.
 
 ## Install
 
+Not published to npm yet. Install straight from GitHub:
+
 ```bash
-npm install fd-conversation-kit
+npm install github:FindDataTechnology/fd-conversation-kit
 ```
 
 ## Usage
