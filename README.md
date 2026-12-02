@@ -83,6 +83,15 @@ npm run build
 
 CI runs the same on Node 22 and 24.
 
+## Publishing
+
+Publishing goes through CI, not a manual `npm publish`:
+
+- bump `version` in `package.json`, commit, tag `fd-conversation-kit-v<version>`, push the tag; or
+- run the **Publish npm package** workflow manually — it dry-runs (`npm pack --dry-run`) by default, and publishes when you enter `publish` in `confirm`.
+
+Auth is npm OIDC trusted publishing (`id-token: write`), so there is no npm token secret. One-time setup: on the package's npmjs.com settings, register the trusted publisher `FindDataTechnology/fd-conversation-kit` · workflow `publish.yml`.
+
 ## License
 
 MIT © FindData Technology
