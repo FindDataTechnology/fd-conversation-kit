@@ -1,0 +1,8 @@
+# 2026-12-02 captured live from svc/fd-erp-agui (fd-prod, ClusterIP) POST /agui/agent
+# captured live, propose is side-effect free (no resume, no order created)
+{"type": "RUN_STARTED", "threadId": "assess-t1", "runId": "assess-r1", "protocolVersion": "1.0"}
+{"type": "STATE_SNAPSHOT", "snapshot": {"quoteRef": "Q-1", "qty": 10, "shipTo": {"name": "张三", "phone": "13800000000"}, "channel": "retail-online", "buyerRef": "agent"}}
+{"type": "TEXT_MESSAGE_START", "messageId": "assess-t1-msg", "role": "assistant"}
+{"type": "TEXT_MESSAGE_CONTENT", "messageId": "assess-t1-msg", "delta": "已解析报价，准备接受并下单。该动作会创建采购订单，需你批准。"}
+{"type": "TEXT_MESSAGE_END", "messageId": "assess-t1-msg"}
+{"type": "RUN_FINISHED", "threadId": "assess-t1", "runId": "assess-t1", "outcome": {"type": "interrupt", "interrupts": [{"id": "approve-accept-quote-assess-t1", "action": "accept_quote", "reason": "接受报价将创建采购订单（副作用）", "payload": {"quoteRef": "Q-1", "qty": 10, "shipTo": {"name": "张三", "phone": "13800000000"}, "channel": "retail-online", "buyerRef": "agent"}}]}}
