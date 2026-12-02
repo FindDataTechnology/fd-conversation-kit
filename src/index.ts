@@ -40,3 +40,11 @@ export type {
   MemoryControllerOptions,
   SendOptions,
 } from "./controller.js";
+
+export {
+  applyAguiFrame,
+  applyRoomSseFrame,
+  attachAgui,
+  attachRoomSse,
+} from "./adapters.js";
+export type { AguiEvent, FrameSource, RoomSseFrame, TurnSink } from "./adapters.js";
